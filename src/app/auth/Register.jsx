@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 
 export default function Register() {
@@ -54,9 +55,9 @@ export default function Register() {
       <div className="mt-10 mb-4 text-white text-center">
         <p className="mb-8">
           Already have an account?{" "}
-          <span className="underline cursor-pointer font-medium ml-2">
+          <Link to="/login" className="underline hover:text-black hover:font-extrabold hover:no-underline cursor-pointer font-medium ml-2">
             Login here
-          </span>
+          </Link>
         </p>
       </div>
       {/* Footer-main*/}

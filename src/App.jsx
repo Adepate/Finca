@@ -37,6 +37,7 @@ function App() {
               <Route path="/contact/success" element={<MessageSuccess />} />
               <Route path="/auth/login" element={<Login />} />
               <Route path="/auth/register" element={<Register />} />
+              
               <Route path="/auth/under-review" element={<UnderReview />} />
               <Route path="/auth/approved" element={<Approved />} />
               <Route
@@ -47,6 +48,11 @@ function App() {
                   </ProtectedRoute>
                 }
               />
+
+              {/**login/reg dont't have an account link path */}
+              <Route path="/login" element={<Login />} />
+              <Route path="/register" element={<Register />} />
+
               <Route path="*" element={<ErrorPage />} />
             </Routes>
           </main>
